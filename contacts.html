@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Мир Котов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <h1 class="header-h1">Мир Котов</h1>
+            <ul class="header-ul">
+                <li class="header-li"><a href="index.html">Главная</a></li>
+                <li class="header-li"><a href="gallery.html">Галерея</a></li>
+                <li class="header-li"><a href="contacts.html" class="active">Контакты</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main">
+        <h2 class="page-title">Контакты</h2>
+        
+        <div class="contacts-wrapper">
+            
+            <div class="card">
+                <h3>Обо мне</h3>
+                <div class="info-block">
+                    <p><strong>ФИО:</strong> Алеся Дёмина</p>
+                    <p><strong>Email:</strong> <a href="mailto:alesya@example.com">alesya@example.com</a></p>
+                    <p><strong>Тема сайта:</strong> Всё о кошках и уходе за ними</p>
+                    <p><strong>Город:</strong> Россия, Москва</p>
+                </div>
+                
+                <p class="social-title">Мои соцсети:</p>
+                <div class="social-buttons">
+                    <a href="#" class="social-btn">Telegram</a>
+                    <a href="#" class="social-btn">VK</a>
+                    <a href="#" class="social-btn">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Написать мне</h3>
+                <form id="contactForm">
+                    <div class="form-line">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" required placeholder="Введите имя">
+                    </div>
+
+                    <div class="form-line">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Введите email">
+                    </div>
+
+                    <div class="form-line">
+                        <label for="subject">Тема</label>
+                        <select id="subject" name="subject">
+                            <option value="">Выберите тему</option>
+                            <option value="question">Вопрос</option>
+                            <option value="suggestion">Предложение</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+
+                    <div class="form-line">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" required placeholder="Напишите сообщение..."></textarea>
+                    </div>
+
+                    <div class="checkbox-line">
+                        <input type="checkbox" id="agree" name="agree" required>
+                        <label for="agree">Согласен с обработкой данных</label>
+                    </div>
+
+                    <button type="submit">Отправить</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h3>Информация</h3>
+                <p class="info-title">График работы:</p>
+                <p>Пн-Пт: 9:00 - 18:00</p>
+                <p>Сб-Вс: выходной</p>
+                <p class="info-title">Частые вопросы:</p>
+                <div class="faq-block">
+                    <p><strong>Как быстро отвечаете?</strong><br>В течение суток</p>
+                    <p><strong>Можно фото кота?</strong><br>Да, присылайте!</p>
+                    <p><strong>Как лучше написать?</strong><br>Через форму или Telegram</p>
+                </div>
+                <p class="info-title">Как связаться:</p>
+                <p>Лучше всего через форму на сайте или в Телеграм</p>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>© Алеся Дёмина, 1 курс, 2026</p>
+    </footer>
+</body>
+</html>

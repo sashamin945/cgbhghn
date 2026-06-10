@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Мир Котов</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1 class="header-h1">Мир Котов</h1>
+            <nav>
+                <ul class="header-ul">
+                    <li class="header-li"><a href="index.html">Главная</a></li>
+                    <li class="header-li"><a href="gallery.html" class="active">Галерея</a></li>
+                    <li class="header-li"><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <section class="gallery-hero">
+            <h2><i class="fas fa-images"></i> Фотогалерея</h2>
+            <p class="subtitle">Мои любимые котики и котята</p>
+        </section>
+
+        <div class="controls-panel">
+            <div class="stats">
+                <span class="stat-item">
+                    <i class="fas fa-image"></i>
+                    Изображений: <span id="image-counter">6</span>
+                </span>
+                <span class="stat-item">
+                    <i class="fas fa-heart"></i>
+                    Всего лайков: <span id="total-likes">0</span>
+                </span>
+            </div>
+        </div>
+
+        <div class="gallery-grid" id="image-gallery">
+
+            <article class="image-card" data-category="cat">
+                <div class="card-image">
+                    <img src="images/image1.jpg" alt="Кошка Снежа" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="1">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Кошка Снежа</h3>
+                    <p class="image-date">18 января 2026</p>
+                    <p class="image-description">Это моя кошка, Снежана. Её нельзя было не добавить!</p>
+                    <div class="image-tags">
+                        <span class="tag">дурная</span>
+                        <span class="tag">мелочь</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cat">
+                <div class="card-image">
+                    <img src="images/image2.jpg" alt="Кошка Пуся" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="2">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Кошка Пуся</h3>
+                    <p class="image-date">18 января 2026</p>
+                    <p class="image-description">Это тоже моя кошка. Пуся, она уже старенькая и много ворчит.</p>
+                    <div class="image-tags">
+                        <span class="tag">зараза</span>
+                        <span class="tag">любимая</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cat">
+                <div class="card-image">
+                    <img src="images/image3.jpg" alt="Кошка Алиса" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="3">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Кошка Алиса</h3>
+                    <p class="image-date">24 декабря 2025</p>
+                    <p class="image-description">Кошка моей подружки. Очень люблю Алисочку, но она, как и Пуся, много ворчит.</p>
+                    <div class="image-tags">
+                        <span class="tag">кусачка</span>
+                        <span class="tag">милая</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cat">
+                <div class="card-image">
+                    <img src="images/image5.jpg" alt="Два котёнка" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="4">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Два котёнка</h3>
+                    <p class="image-date">4 июня 2025</p>
+                    <p class="image-description">Племянники Матвея. Имена я им не дала, а с августа я их больше не видела.</p>
+                    <div class="image-tags">
+                        <span class="tag">резвые</span>
+                        <span class="tag">игручие</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cat">
+                <div class="card-image">
+                    <img src="images/image4.jpg" alt="Кот Матюша" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="5">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Кот Матюша</h3>
+                    <p class="image-date">12 июля 2025</p>
+                    <p class="image-description">Котик с моей дачи. Очень ласковый и мурчащий мальчик.</p>
+                    <div class="image-tags">
+                        <span class="tag">мурчалка</span>
+                        <span class="tag">матвеечка</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="image-card" data-category="cat">
+                <div class="card-image">
+                    <img src="images/image6.jpg" alt="Кот из кафе" class="gallery-img" loading="lazy">
+                    <div class="image-overlay">
+                        <button class="like-btn" data-id="6">
+                            <i class="far fa-heart"></i>
+                            <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="image-title">Кот из кафе</h3>
+                    <p class="image-date">6 января 2026</p>
+                    <p class="image-description">Этого котика я сфотографировала в котокафе.</p>
+                    <div class="image-tags">
+                        <span class="tag">деловой</span>
+                        <span class="tag">соня</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <aside class="gallery-info">
+            <h3><i class="fas fa-lightbulb"></i> Интересный факт</h3>
+            <p>Кошки способны поворачивать уши на 180 градусов! У них целых 32 мышцы в ушной области — против всего 6 у человека.</p>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <p>© Алеся Дёмина, студентка 1 курса, 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
